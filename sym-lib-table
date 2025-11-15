@@ -3,4 +3,5 @@
   (lib (name "ICE40HX1K-VQ100")(type "KiCad")(uri "${KIPRJMOD}/ICE40HX1K-VQ100.kicad_sym")(options "")(descr ""))
   (lib (name "SN74LVC8T245DWR")(type "KiCad")(uri "${KIPRJMOD}/SN74LVC8T245DWR.kicad_sym")(options "")(descr ""))
   (lib (name "x68k")(type "KiCad")(uri "${KIPRJMOD}/x68k.kicad_sym")(options "")(descr ""))
+  (lib (name "galspanic")(type "KiCad")(uri "${KIPRJMOD}/galspanic.kicad_sym")(options "")(descr ""))
 )
