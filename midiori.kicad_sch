@@ -12057,6 +12057,12 @@
 		(uuid "7b2faacc-1765-4775-9f48-bc532eabae66")
 	)
 	(junction
+		(at 246.38 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7d56f545-1434-4903-8eb6-bbf9c281d554")
+	)
+	(junction
 		(at 275.59 76.2)
 		(diameter 1.016)
 		(color 0 0 0 0)
@@ -12667,6 +12673,16 @@
 			(type solid)
 		)
 		(uuid "18d43d2d-e5e1-443b-9aa6-6f7a696dc378")
+	)
+	(wire
+		(pts
+			(xy 246.38 63.5) (xy 260.35 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19628a87-ffa9-4290-a8e2-fdfd6e02504f")
 	)
 	(wire
 		(pts
@@ -14170,7 +14186,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 62.23) (xy 246.38 78.74)
+			(xy 246.38 62.23) (xy 246.38 63.5)
 		)
 		(stroke
 			(width 0)
@@ -14370,7 +14386,7 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 63.5) (xy 260.35 63.5)
+			(xy 241.3 63.5) (xy 246.38 63.5)
 		)
 		(stroke
 			(width 0)
@@ -16387,6 +16403,16 @@
 			(type solid)
 		)
 		(uuid "e5171386-7876-49f3-b9de-d25c1d94e308")
+	)
+	(wire
+		(pts
+			(xy 246.38 63.5) (xy 246.38 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5517495-1dcd-464e-9247-22c8417ee023")
 	)
 	(wire
 		(pts
@@ -18418,7 +18444,7 @@
 		)
 		(uuid "63365eb0-8584-4fd8-abf2-b88952dbdcc6")
 	)
-	(label "CEM4"
+	(label "CEM2"
 		(at 283.21 158.75 180)
 		(effects
 			(font
@@ -19448,7 +19474,7 @@
 		)
 		(uuid "a030e0d9-e08d-4d1b-8fdd-7c8026caaf3c")
 	)
-	(label "CEM3"
+	(label "CEM5"
 		(at 374.65 78.74 180)
 		(effects
 			(font
@@ -19578,7 +19604,7 @@
 		)
 		(uuid "a861acf1-8b43-4c75-bdf2-062cd48adc85")
 	)
-	(label "CEM2"
+	(label "CEM3"
 		(at 328.93 78.74 180)
 		(effects
 			(font
@@ -20778,7 +20804,7 @@
 		)
 		(uuid "ed111c7e-54c7-4de1-a186-cd03f157bf85")
 	)
-	(label "CEM5"
+	(label "CEM4"
 		(at 328.93 158.75 180)
 		(effects
 			(font
@@ -32402,7 +32428,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "95e211dc-80b5-4837-a905-fc3171850833")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR0161"
 			(at 275.59 177.8 0)
 			(effects
 				(font
@@ -32451,7 +32477,7 @@
 		(instances
 			(project "midiori"
 				(path "/594fedd7-dd66-4fa5-86b2-b4efaf788f81"
-					(reference "#PWR04")
+					(reference "#PWR0161")
 					(unit 1)
 				)
 			)
@@ -32858,7 +32884,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "cbfc5f11-56e4-42e4-aebc-2235bb2b25e2")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR0160"
 			(at 275.59 97.79 0)
 			(effects
 				(font
@@ -32907,7 +32933,7 @@
 		(instances
 			(project "midiori"
 				(path "/594fedd7-dd66-4fa5-86b2-b4efaf788f81"
-					(reference "#PWR03")
+					(reference "#PWR0160")
 					(unit 1)
 				)
 			)
