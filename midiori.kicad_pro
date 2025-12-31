@@ -233,36 +233,7 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [
-      [
-        "pin_to_pin|1485900|1930400|4285dfb3-1b1f-4e45-a24a-f261e8315b6a|e66ecfdc-2855-4315-8899-b83cf7fd42c1|/594fedd7-dd66-4fa5-86b2-b4efaf788f81|/594fedd7-dd66-4fa5-86b2-b4efaf788f81|/594fedd7-dd66-4fa5-86b2-b4efaf788f81",
-        ""
-      ],
-      [
-        "pin_to_pin|1485900|1955800|c498ff2f-5d25-4691-8e13-1dfa8a96037a|e66ecfdc-2855-4315-8899-b83cf7fd42c1|/594fedd7-dd66-4fa5-86b2-b4efaf788f81|/594fedd7-dd66-4fa5-86b2-b4efaf788f81|/594fedd7-dd66-4fa5-86b2-b4efaf788f81",
-        ""
-      ],
-      [
-        "pin_to_pin|927100|1066800|dd5f4489-46d3-4830-9fdf-f57c0f2dbcde|3b1408be-75b4-4a2c-9005-10a0b43bae15|/594fedd7-dd66-4fa5-86b2-b4efaf788f81|/594fedd7-dd66-4fa5-86b2-b4efaf788f81|/594fedd7-dd66-4fa5-86b2-b4efaf788f81",
-        ""
-      ],
-      [
-        "pin_to_pin|927100|1879600|224bf6d9-87fb-4144-8a80-ed5198b3eda8|3b1408be-75b4-4a2c-9005-10a0b43bae15|/594fedd7-dd66-4fa5-86b2-b4efaf788f81|/594fedd7-dd66-4fa5-86b2-b4efaf788f81|/594fedd7-dd66-4fa5-86b2-b4efaf788f81",
-        ""
-      ],
-      [
-        "pin_to_pin|927100|2286000|2c012003-4ec8-43df-a605-abdc5786f796|3b1408be-75b4-4a2c-9005-10a0b43bae15|/594fedd7-dd66-4fa5-86b2-b4efaf788f81|/594fedd7-dd66-4fa5-86b2-b4efaf788f81|/594fedd7-dd66-4fa5-86b2-b4efaf788f81",
-        ""
-      ],
-      [
-        "pin_to_pin|927100|254000|138e3f5f-92e4-4f39-a8e7-d628ec564e5b|3b1408be-75b4-4a2c-9005-10a0b43bae15|/594fedd7-dd66-4fa5-86b2-b4efaf788f81|/594fedd7-dd66-4fa5-86b2-b4efaf788f81|/594fedd7-dd66-4fa5-86b2-b4efaf788f81",
-        ""
-      ],
-      [
-        "pin_to_pin|927100|660400|6167b96e-b55b-4706-982a-77419d9da280|3b1408be-75b4-4a2c-9005-10a0b43bae15|/594fedd7-dd66-4fa5-86b2-b4efaf788f81|/594fedd7-dd66-4fa5-86b2-b4efaf788f81|/594fedd7-dd66-4fa5-86b2-b4efaf788f81",
-        ""
-      ]
-    ],
+    "erc_exclusions": [],
     "meta": {
       "version": 0
     },
