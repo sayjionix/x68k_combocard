@@ -11725,6 +11725,12 @@
 		(uuid "108d009e-9ec3-4cc5-b3aa-2987b8b51ff1")
 	)
 	(junction
+		(at 190.5 240.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "150f21fc-5382-4fdd-9b66-23776562bda8")
+	)
+	(junction
 		(at 24.13 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -11819,12 +11825,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2fcddc95-bde8-4fe6-b1b4-f7a575aa2754")
-	)
-	(junction
-		(at 217.17 240.03)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "34341677-969e-4723-bb4c-a9824e98dd12")
 	)
 	(junction
 		(at 91.44 246.38)
@@ -12307,12 +12307,6 @@
 		(uuid "e2dadad2-c6e0-4b45-953c-038cff922423")
 	)
 	(junction
-		(at 190.5 240.03)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e44eeb4a-ac8b-4b16-b1ef-3978d76c9c45")
-	)
-	(junction
 		(at 92.71 22.86)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -12329,6 +12323,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ebe2b047-1c4a-4eed-bd26-ad5c0e4abbd0")
+	)
+	(junction
+		(at 217.17 240.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ebf52ed5-b16c-4df6-b86b-d3508fcb00fe")
 	)
 	(junction
 		(at 175.26 40.64)
@@ -13868,6 +13868,16 @@
 	)
 	(wire
 		(pts
+			(xy 190.5 240.03) (xy 196.85 240.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5af2904d-58ff-47a3-b14a-48ab0e5e0acc")
+	)
+	(wire
+		(pts
 			(xy 359.41 83.82) (xy 360.68 83.82)
 		)
 		(stroke
@@ -14588,7 +14598,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 240.03) (xy 196.85 240.03)
+			(xy 185.42 240.03) (xy 190.5 240.03)
 		)
 		(stroke
 			(width 0)
@@ -15325,16 +15335,6 @@
 			(type default)
 		)
 		(uuid "d34cce55-2bef-4784-9a4a-1c5b3938e83c")
-	)
-	(wire
-		(pts
-			(xy 185.42 240.03) (xy 190.5 240.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d3e1ffd7-c30d-4d2f-938d-3eaf59e08b2e")
 	)
 	(wire
 		(pts
@@ -20885,7 +20885,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005c0f75d2")
-		(property "Reference" "R6"
+		(property "Reference" "R2"
 			(at 294.64 227.1522 90)
 			(effects
 				(font
@@ -20936,7 +20936,7 @@
 		(instances
 			(project ""
 				(path "/594fedd7-dd66-4fa5-86b2-b4efaf788f81"
-					(reference "R6")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -21015,7 +21015,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005c0fb39c")
-		(property "Reference" "R9"
+		(property "Reference" "R3"
 			(at 273.05 239.8522 90)
 			(effects
 				(font
@@ -21066,7 +21066,7 @@
 		(instances
 			(project ""
 				(path "/594fedd7-dd66-4fa5-86b2-b4efaf788f81"
-					(reference "R9")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -23723,7 +23723,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 190.5 240.03 0)
+		(at 190.5 232.41 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -23731,7 +23731,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005cce608d")
 		(property "Reference" "#PWR0109"
-			(at 190.5 243.84 0)
+			(at 190.5 236.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23740,7 +23740,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 190.881 235.6358 0)
+			(at 190.881 228.0158 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23748,7 +23748,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 190.5 240.03 0)
+			(at 190.5 232.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23757,7 +23757,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 190.5 240.03 0)
+			(at 190.5 232.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23766,7 +23766,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 190.5 240.03 0)
+			(at 190.5 232.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23787,7 +23787,7 @@
 	)
 	(symbol
 		(lib_id "power:+1V2")
-		(at 217.17 240.03 0)
+		(at 217.17 232.41 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -23795,7 +23795,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005cce6a14")
 		(property "Reference" "#PWR0110"
-			(at 217.17 243.84 0)
+			(at 217.17 236.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23804,7 +23804,7 @@
 			)
 		)
 		(property "Value" "+1V2"
-			(at 217.551 235.6358 0)
+			(at 217.551 228.0158 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23812,7 +23812,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 217.17 240.03 0)
+			(at 217.17 232.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23821,7 +23821,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 217.17 240.03 0)
+			(at 217.17 232.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23830,7 +23830,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 217.17 240.03 0)
+			(at 217.17 232.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24072,7 +24072,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005cd36c29")
-		(property "Reference" "R3"
+		(property "Reference" "R1"
 			(at 173.228 81.3816 0)
 			(effects
 				(font
@@ -24125,7 +24125,7 @@
 		(instances
 			(project ""
 				(path "/594fedd7-dd66-4fa5-86b2-b4efaf788f81"
-					(reference "R3")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -28869,7 +28869,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005e1edb99")
-		(property "Reference" "J4"
+		(property "Reference" "J3"
 			(at 289.56 238.3536 0)
 			(effects
 				(font
@@ -28929,7 +28929,7 @@
 		(instances
 			(project ""
 				(path "/594fedd7-dd66-4fa5-86b2-b4efaf788f81"
-					(reference "J4")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -30391,6 +30391,74 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 217.17 236.22 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7374d7bb-0986-413e-bcf7-8f4f5608347e")
+		(property "Reference" "R5"
+			(at 218.948 235.0516 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "0R"
+			(at 218.948 237.363 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 218.948 236.22 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 217.17 236.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 217.17 236.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "59197e4a-712c-4972-bbaf-7636c40695ed")
+		)
+		(pin "1"
+			(uuid "5121bee5-2140-479b-9897-8f02688fd8ee")
+		)
+		(instances
+			(project "midiori"
+				(path "/594fedd7-dd66-4fa5-86b2-b4efaf788f81"
+					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 331.47 194.31 0)
 		(unit 1)
@@ -30532,7 +30600,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "795f938e-2d7d-47c8-8754-ba480f88554f")
-		(property "Reference" "JP2"
+		(property "Reference" "JP3"
 			(at 367.4111 193.1606 90)
 			(effects
 				(font
@@ -30590,7 +30658,7 @@
 		(instances
 			(project "midiori"
 				(path "/594fedd7-dd66-4fa5-86b2-b4efaf788f81"
-					(reference "JP2")
+					(reference "JP3")
 					(unit 1)
 				)
 			)
@@ -31010,7 +31078,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "84ebd5ee-fecf-4dd5-8b94-f1d573b8b361")
-		(property "Reference" "JP4"
+		(property "Reference" "JP1"
 			(at 392.8111 193.1606 90)
 			(effects
 				(font
@@ -31068,7 +31136,7 @@
 		(instances
 			(project "midiori"
 				(path "/594fedd7-dd66-4fa5-86b2-b4efaf788f81"
-					(reference "JP4")
+					(reference "JP1")
 					(unit 1)
 				)
 			)
@@ -31592,6 +31660,74 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 190.5 236.22 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b1090088-ce7e-42dc-b626-91aedbbe608d")
+		(property "Reference" "R4"
+			(at 192.278 235.0516 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "0R"
+			(at 192.278 237.363 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 192.278 236.22 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 190.5 236.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 190.5 236.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c9e53610-baf3-4f21-9a7c-51b44305c639")
+		)
+		(pin "1"
+			(uuid "f7d1c394-aa62-489e-b2ce-a617d4b0aed9")
+		)
+		(instances
+			(project "midiori"
+				(path "/594fedd7-dd66-4fa5-86b2-b4efaf788f81"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 300.99 20.32 0)
 		(unit 1)
@@ -31792,7 +31928,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c720e334-1c43-4424-801b-3778bb4da92c")
-		(property "Reference" "JP3"
+		(property "Reference" "JP2"
 			(at 380.1111 193.1606 90)
 			(effects
 				(font
@@ -31850,7 +31986,7 @@
 		(instances
 			(project "midiori"
 				(path "/594fedd7-dd66-4fa5-86b2-b4efaf788f81"
-					(reference "JP3")
+					(reference "JP2")
 					(unit 1)
 				)
 			)
@@ -32261,7 +32397,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "d66db686-e406-4fea-81dc-bbf8caf16580")
-		(property "Reference" "JP1"
+		(property "Reference" "JP4"
 			(at 354.7111 193.1606 90)
 			(effects
 				(font
@@ -32319,7 +32455,7 @@
 		(instances
 			(project "midiori"
 				(path "/594fedd7-dd66-4fa5-86b2-b4efaf788f81"
-					(reference "JP1")
+					(reference "JP4")
 					(unit 1)
 				)
 			)
