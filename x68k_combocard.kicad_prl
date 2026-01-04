@@ -58,7 +58,7 @@
     "ssh_key": ""
   },
   "meta": {
-    "filename": "midiori.kicad_prl",
+    "filename": "x68k_combocard.kicad_prl",
     "version": 5
   },
   "net_inspector_panel": {
