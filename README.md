@@ -64,6 +64,8 @@ While programming the PLD, I did not bother to set the fuse bit or to use the "E
 
 ## 3D-printed Parts
 There are *.stl files available in the models/ directory to print a fitting slot cover for the X68000 and to print two ejection levers.
+![x68k_pull](models/x68k_pull/x68k_pull.png){height=200}
+![x68k_combocard_slotcover](models/x68k_combocard_slotcover/x68k_combocard_slotcover.png){height=200}
 
 # License
 The __X68000 Combo Card__ is released under the MIT License and based on the following work:
