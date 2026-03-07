@@ -38,16 +38,32 @@ Memory expansion:
 | JP1-JP4 | 4   | Pin-Header 3-pole, 2.54mm               |                     |                      |
 
 # Build Instructions
-TBD
 
 ## Ordering the PCB
-TBD
+The PCB can be ordered at any PCB manufacturer, such as JLCPCB or PCBWay. In the fab/ directory, there is a ZIP file with the Gerber and drill files, that can be used as-is to upload it to the manufacturer.
 
-## Programming the SPI Flash
-TBD
+For most manufacturers, you can likely leave all order options with their default values. I did not bother going for ENIG Gold plating and gold plated fingers and chose the cheaper, leaded HASL option instead. If you plan to solder your board in a reflow-process, it is advisable to add a stencil for the TOP layer to your order.
 
-## Programming the PLD
-TBD
+If the manufacturer of your choice supports chamfered board edges for the contacts, it is advisable to choose that option. Alternatively the board edges can also be carefully sanded down manually, to make the insertion into the X68000 expansion slots easier.
+
+## Programming the SPI Flash (Midi interface)
+The AT25SF08 SPI Flash holds the bitstream for the FPGA. On power-up, the FPGA pulls the bitstream via SPI from the flash chip automatically, so there is no need to program the FPGA itself. Prior to being soldered to the PCB, the AT25SF08 SPI Flash can be programmed using
+* XGecu T48 (TL866II-3G) Universal Programmer (recommended, easier way)
+* Any SPI flash toolchain, for example _flashrom_, with any supported FTDI USB-SPI chipset (e.g. FT2232H)
+
+The compiled bitstream of the Midiori project can be found in the gateware/ directory and can be programmed using one of the above-mentioned ways as-is.
+
+The 10-pin header on the board also allows for later In-Circuit connection to the SPI flash.
+
+## Programming the PLD (RAM expansion)
+The Programmable Logic Device (PLD) ATF22V10 is responsible for controlling the enable lines to the five SRAM chips based on the jumper JP1-JP4 settings, the address lines A21 to A23 and the X68000's Address Strobe (/AS) signal. It will also control the Data Transfer Acknowledge (DTACK) signal and pull it low once the memory has completed the data transfer.
+
+The PLD can be programmed prior to soldering with the XGecu T48 (TL866II-3G) Universal Programmer. The *.pld source file and the compiled *.jed file can be found in the pld/ directory. If you want to compile your own *.jed file, please note that the syntax of the *pld file is written for the GALasm compiler (https://github.com/daveho/GALasm) and won't work with programs like WinCUPL.
+
+While programming the PLD, I did not bother to set the fuse bit or to use the "Encrypt chip" feature of the XGecu T48 programmer. This way, the chip can be easily verified against the *.jed file after programming.
+
+## 3D-printed Parts
+There are *.stl files available in the models/ directory to print a fitting slot cover for the X68000 and to print two ejection levers.
 
 # License
 The __X68000 Combo Card__ is released under the MIT License and based on the following work:
