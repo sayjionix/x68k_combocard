@@ -64,8 +64,8 @@ While programming the PLD, I did not bother to set the fuse bit or to use the "E
 
 ## 3D-printed Parts
 There are *.stl files available in the models/ directory to print a fitting slot cover for the X68000 and to print two ejection levers.
-![x68k_pull](models/x68k_pull/x68k_pull.png){height=200}
-![x68k_combocard_slotcover](models/x68k_combocard_slotcover/x68k_combocard_slotcover.png){height=200}
+<img src="models/x68k_combocard_slotcover/x68k_combocard_slotcover.png" alt="x68k_pull" height="200">
+<img src="models/x68k_pull/x68k_pull.png" alt="x68k_combocard_slotcover" height="200">
 
 # License
 The __X68000 Combo Card__ is released under the MIT License and based on the following work:
@@ -73,7 +73,7 @@ The __X68000 Combo Card__ is released under the MIT License and based on the fol
 * the __Midiori__ MIDI Interface Card, released under CC0 license, Copyright (c) Thomas Daede (tdaede)
 * the __GALSPanic__ X68000 RAM Expansion Card, released under the MIT License, Copyright (c) 2020 stas2k
 
-Please refer to the LICENSE file for more information.
+Please refer to the [LICENSE](./LICENSE) file for more information.
 
 # Changelog
 v1.0, 06.01.2026: Initial version, based on midiori v2.2 and GALSPanic v2.0
