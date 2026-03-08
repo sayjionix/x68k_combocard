@@ -1,6 +1,10 @@
 # Introduction
 The __X68000 Combo Card__ combines the __Midiori__ MIDI Interface Card and the __GALSPanic__ X68000 RAM Expansion Card on a single PCB. This way, both extensions can be built with less effort and one X68000 expansion slot stays available for other cards.
 
+<img src="x68k_combocard_rev1.jpg" alt="x68k_combocard_rev1" height="400">
+
+Important notice: The Sharp X68000 does not automatically detect the available RAM. Boot into Human68k and use SWITCH.X to configure the amount of RAM installed in your machine. After a restart, the expanded memory should then be shown by LHES or memory test programs such as memtest68k. There is nothing to configure for the MIDI interface, just start playing your favourite games that support MIDI music.
+
 For Midiori- or GALSPanic-specific documentation, manuals and compatibility lists, please refer to the respective github-pages.
 
 https://github.com/tdaede/midiori
@@ -47,7 +51,7 @@ For most manufacturers, you can likely leave all order options with their defaul
 If the manufacturer of your choice supports chamfered board edges for the contacts, it is advisable to choose that option. Alternatively the board edges can also be carefully sanded down manually, to make the insertion into the X68000 expansion slots easier.
 
 ## Programming the SPI Flash (Midi interface)
-The AT25SF08 SPI Flash holds the bitstream for the FPGA. On power-up, the FPGA pulls the bitstream via SPI from the flash chip automatically, so there is no need to program the FPGA itself. Prior to being soldered to the PCB, the AT25SF08 SPI Flash can be programmed using
+The AT25SF08 SPI Flash holds the bitstream for the FPGA. On power-up, the FPGA pulls the bitstream via SPI from the flash chip automatically, so there is no need to program the FPGA itself. Prior to being soldered to the PCB, the AT25SF08 SPI Flash can be programmed using either:
 * XGecu T48 (TL866II-3G) Universal Programmer (recommended, easier way)
 * Any SPI flash toolchain, for example _flashrom_, with any supported FTDI USB-SPI chipset (e.g. FT2232H)
 
@@ -64,6 +68,7 @@ While programming the PLD, I did not bother to set the fuse bit or to use the "E
 
 ## 3D-printed Parts
 There are *.stl files available in the models/ directory to print a fitting slot cover for the X68000 and to print two ejection levers.
+
 <img src="models/x68k_combocard_slotcover/x68k_combocard_slotcover.png" alt="x68k_pull" height="200">
 <img src="models/x68k_pull/x68k_pull.png" alt="x68k_combocard_slotcover" height="200">
 
