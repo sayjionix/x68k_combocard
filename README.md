@@ -37,14 +37,14 @@ Memory expansion:
 |---------|:---:|-----------------------------------------|---------------------|----------------------|
 | U13-U17 | 5   | 16Mb 1M x16 Low Power SRAM (2MB)        | CY62167ELL-45ZXI    | 727-CY62167ELL-45ZXI |
 | U12     | 1   | Atmel ATF22V10C PLD                     | ATF22V10C-10XU      | 556-ATF22V10C-10XU   |
-| C24-C29 | 6   | SMD Ceramic Capacitor 100nF, 16V (0603) |                     |                      |
+| C24-C29 | 6   | SMD Ceramic Capacitor 100nF, 16V (0805) | C0805C104M4RACTU    | 80-C0805C104M4R      |
 | C30     | 1   | Electrolytic Cap 220uF, 16V             | REF0611221M016K     | 581-REF0611221M016K  |
 | JP1-JP4 | 4   | Pin-Header 3-pole, 2.54mm               |                     |                      |
 
 # Build Instructions
 
 ## Ordering the PCB
-The PCB can be ordered at any PCB manufacturer, such as JLCPCB or PCBWay. In the fab/ directory, there is a ZIP file with the Gerber and drill files, that can be used as-is to upload it to the manufacturer.
+The PCB can be ordered at any PCB manufacturer, such as JLCPCB or PCBWay. In the [fab/](fab/) directory, there is a ZIP file with the Gerber and drill files, that can be used as-is to upload it to the manufacturer.
 
 For most manufacturers, you can likely leave all order options with their default values. I did not bother going for ENIG Gold plating and gold plated fingers and chose the cheaper, leaded HASL option instead. If you plan to solder your board in a reflow-process, it is advisable to add a stencil for the TOP layer to your order.
 
@@ -55,22 +55,35 @@ The AT25SF08 SPI Flash holds the bitstream for the FPGA. On power-up, the FPGA p
 * XGecu T48 (TL866II-3G) Universal Programmer (recommended, easier way)
 * Any SPI flash toolchain, for example _flashrom_, with any supported FTDI USB-SPI chipset (e.g. FT2232H)
 
-The compiled bitstream of the Midiori project can be found in the gateware/ directory and can be programmed using one of the above-mentioned ways as-is.
+The compiled bitstream of the Midiori project can be found in the [gateware/](gateware/) directory and can be programmed using one of the above-mentioned ways as-is.
 
 The 10-pin header on the board also allows for later In-Circuit connection to the SPI flash.
 
 ## Programming the PLD (RAM expansion)
 The Programmable Logic Device (PLD) ATF22V10 is responsible for controlling the enable lines to the five SRAM chips based on the jumper JP1-JP4 settings, the address lines A21 to A23 and the X68000's Address Strobe (/AS) signal. It will also control the Data Transfer Acknowledge (DTACK) signal and pull it low once the memory has completed the data transfer.
 
-The PLD can be programmed prior to soldering with the XGecu T48 (TL866II-3G) Universal Programmer. The *.pld source file and the compiled *.jed file can be found in the pld/ directory. If you want to compile your own *.jed file, please note that the syntax of the *pld file is written for the GALasm compiler (https://github.com/daveho/GALasm) and won't work with programs like WinCUPL.
+The PLD can be programmed prior to soldering with the XGecu T48 (TL866II-3G) Universal Programmer. The *.pld source file and the compiled *.jed file can be found in the [pld/](pld/) directory. If you want to compile your own *.jed file, please note that the syntax of the *.pld file is written for the GALasm compiler (https://github.com/daveho/GALasm) and won't work with programs like WinCUPL.
 
 While programming the PLD, I did not bother to set the fuse bit or to use the "Encrypt chip" feature of the XGecu T48 programmer. This way, the chip can be easily verified against the *.jed file after programming.
 
 ## 3D-printed Parts
-There are *.stl files available in the models/ directory to print a fitting slot cover for the X68000 and to print two ejection levers.
+There are *.stl files available in the [models/](models/) directory to print a fitting slot cover for the X68000 and to print two ejection levers.
 
 <img src="models/x68k_combocard_slotcover/x68k_combocard_slotcover.png" alt="x68k_pull" height="200">
 <img src="models/x68k_pull/x68k_pull.png" alt="x68k_combocard_slotcover" height="200">
+
+## Mini-DIN Adapter
+The MIDI output uses a 5-pole Mini-DIN socket, to not exceed the height of a single expansion slot. This requires either building a Mini-DIN to DIN adapter, or to directly build a Mini-DIN to DIN MIDI cable. The pinout of the Mini-DIN socket follows the standard MIDI pinout:<br>
+1 - N/C<br>
+2 - GND<br>
+3 - N/C<br>
+4 - 5V Ref<br>
+5 - MIDI Out
+
+# Changelog
+**v1.1, 09.03.2026:** Fixed routing of U12, removed MSK jumper completely, updated *.pld and *.jed files for U12, harmonized cap footprints to all 0805
+
+**v1.0, 06.01.2026:** Initial version, based on midiori v2.2 and GALSPanic v2.0. This version needs to have the 10MB and MSK jumpers (JP4, JP5) removed and pin 23 of U12 patched to pin 1 in order for the memory expansion to work. It is recommended to build v1.1 instead.
 
 # License
 The __X68000 Combo Card__ is released under the MIT License and based on the following work:
@@ -80,5 +93,3 @@ The __X68000 Combo Card__ is released under the MIT License and based on the fol
 
 Please refer to the [LICENSE](./LICENSE) file for more information.
 
-# Changelog
-v1.0, 06.01.2026: Initial version, based on midiori v2.2 and GALSPanic v2.0
